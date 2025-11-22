@@ -1,0 +1,406 @@
+[
+    {
+        "nome": "Caipirinha",
+        "ingredientes": [
+            "50ml de cachaça",
+            "1 limão",
+            "2 colheres de chá de açúcar",
+            "gelo"
+        ],
+        "instrucoes": "Corte o limão em pedaços, adicione o açúcar e amasse. Adicione a cachaça e gelo. Misture bem.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/xyrppt1469090521.jpg"
+    },
+    {
+        "nome": "Mojito",
+        "ingredientes": [
+            "50ml de rum branco",
+            "1 limão",
+            "2 colheres de chá de açúcar",
+            "folhas de hortelã",
+            "água com gás",
+            "gelo"
+        ],
+        "instrucoes": "Amasse o limão com o açúcar e as folhas de hortelã. Adicione o rum, gelo e complete com água com gás. Misture bem.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/metwgh1606770327.jpg"
+    },
+    {
+        "nome": "Daiquiri",
+        "ingredientes": [
+            "50ml de rum branco",
+            "25ml de suco de limão",
+            "15ml de xarope de açúcar",
+            "gelo"
+        ],
+        "instrucoes": "Adicione todos os ingredientes em uma coqueteleira com gelo. Agite bem e coe para um copo resfriado.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/mrz9091589574515.jpg"
+    },
+
+    {
+        "nome": "Margarita",
+        "ingredientes": [
+            "50ml de tequila",
+            "25ml de triple sec",
+            "25ml de suco de limão",
+            "sal",
+            "gelo"
+        ],
+        "instrucoes": "Bata todos os ingredientes com gelo na coqueteleira e sirva em um copo com borda de sal.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/5noda61589575158.jpg"
+    },
+    {
+        "nome": "Piña Colada",
+        "ingredientes": [
+            "50ml de rum",
+            "100ml de suco de abacaxi",
+            "50ml de leite de coco",
+            "gelo"
+        ],
+        "instrucoes": "Bata todos os ingredientes com gelo até ficar homogêneo e sirva.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/cpf4j51504371346.jpg"
+    },
+    {
+        "nome": "Bloody Mary",
+        "ingredientes": [
+            "50ml de vodca",
+            "100ml de suco de tomate",
+            "suco de limão",
+            "molho inglês",
+            "molho de pimenta",
+            "sal",
+            "pimenta",
+            "gelo"
+        ],
+        "instrucoes": "Misture tudo em um copo com gelo e mexa bem.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/t6caa21582485702.jpg"
+    },
+    {
+        "nome": "Manhattan",
+        "ingredientes": [
+            "50ml de whisky",
+            "20ml de vermute doce",
+            "gotas de angostura",
+            "gelo"
+        ],
+        "instrucoes": "Mexa todos os ingredientes com gelo e coe para um copo resfriado.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/ec2jtz1504373761.jpg"
+    },
+    {
+        "nome": "Old Fashioned",
+        "ingredientes": [
+            "50ml de bourbon",
+            "1 cubo de açúcar",
+            "gotas de angostura",
+            "gelo",
+            "casca de laranja"
+        ],
+        "instrucoes": "Amasse o açúcar com a angostura, adicione gelo e bourbon e mexa.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/vrwquq1478252802.jpg"
+    },
+    {
+        "nome": "Cosmopolitan",
+        "ingredientes": [
+            "40ml de vodca",
+            "20ml de triple sec",
+            "20ml de suco de cranberry",
+            "10ml de suco de limão",
+            "gelo"
+        ],
+        "instrucoes": "Bata tudo na coqueteleira com gelo e sirva.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/kpsajh1504368362.jpg"
+    },
+    {
+        "nome": "Negroni",
+        "ingredientes": [
+            "30ml de gin",
+            "30ml de vermute rosso",
+            "30ml de Campari",
+            "gelo"
+        ],
+        "instrucoes": "Misture tudo com gelo e sirva com casca de laranja.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/qgdu971561574065.jpg"
+    },
+    {
+        "nome": "Aperol Spritz",
+        "ingredientes": [
+            "60ml de Aperol",
+            "90ml de prosecco",
+            "água com gás",
+            "gelo"
+        ],
+        "instrucoes": "Coloque primeiro o prosecco, depois o Aperol e finalize com um splash de água com gás.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/iloasq1587661955.jpg"
+    },
+    {
+        "nome": "Whisky Sour",
+        "ingredientes": [
+            "50ml de whisky",
+            "25ml de suco de limão",
+            "20ml de xarope de açúcar",
+            "gelo"
+        ],
+        "instrucoes": "Bata todos os ingredientes com gelo e sirva coado.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/hbkfsh1589574990.jpg"
+    },
+    {
+        "nome": "Mai Tai",
+        "ingredientes": [
+            "40ml de rum branco",
+            "20ml de rum escuro",
+            "15ml de triple sec",
+            "15ml de xarope de amêndoas",
+            "suco de limão",
+            "gelo"
+        ],
+        "instrucoes": "Bata tudo com gelo e sirva.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/twyrrp1439907470.jpg"
+    },
+    {
+        "nome": "Gin Tônica",
+        "ingredientes": [
+            "50ml de gin",
+            "água tônica",
+            "gelo",
+            "limão"
+        ],
+        "instrucoes": "Adicione gin, gelo e complete com tônica.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/z0omyp1582480573.jpg"
+    },
+    {
+        "nome": "Martini",
+        "ingredientes": [
+            "60ml de gin",
+            "10ml de vermute seco",
+            "gelo"
+        ],
+        "instrucoes": "Mexa gin e vermute com gelo e sirva com azeitona.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/71t8581504353095.jpg"
+    },
+    {
+        "nome": "Espresso Martini",
+        "ingredientes": [
+            "40ml de vodca",
+            "20ml de licor de café",
+            "1 café espresso",
+            "gelo"
+        ],
+        "instrucoes": "Bata todos os ingredientes com gelo e sirva.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/n0sx531504372951.jpg"
+    },
+    {
+        "nome": "Tom Collins",
+        "ingredientes": [
+            "50ml de gin",
+            "25ml de suco de limão",
+            "15ml de xarope de açúcar",
+            "água com gás",
+            "gelo"
+        ],
+        "instrucoes": "Misture gin, limão e açúcar com gelo e complete com água com gás.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/qystvv1472719317.jpg"
+    },
+    {
+        "nome": "Sidecar",
+        "ingredientes": [
+            "50ml de conhaque",
+            "20ml de triple sec",
+            "20ml de suco de limão",
+            "gelo"
+        ],
+        "instrucoes": "Bata na coqueteleira e sirva.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/x72sik1606854964.jpg"
+    },
+    {
+        "nome": "Irish Coffee",
+        "ingredientes": [
+            "40ml de whiskey irlandês",
+            "1 xícara de café quente",
+            "creme",
+            "açúcar"
+        ],
+        "instrucoes": "Misture café, whiskey e açúcar e adicione creme por cima.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/sywsqw1439906999.jpg"
+    },
+    {
+        "nome": "Sex on the Beach",
+        "ingredientes": [
+            "40ml de vodca",
+            "40ml de suco de laranja",
+            "20ml de licor de pêssego",
+            "20ml de suco de cranberry",
+            "gelo"
+        ],
+        "instrucoes": "Misture todos os ingredientes com gelo.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/fi67641606765835.jpg"
+    },
+    {
+        "nome": "Tequila Sunrise",
+        "ingredientes": [
+            "50ml de tequila",
+            "100ml de suco de laranja",
+            "15ml de grenadine",
+            "gelo"
+        ],
+        "instrucoes": "Misture tequila e suco e adicione grenadine lentamente.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/quqyqp1480879103.jpg"
+    },
+    {
+        "nome": "Cuba Libre",
+        "ingredientes": [
+            "50ml de rum",
+            "Coca-Cola",
+            "limão",
+            "gelo"
+        ],
+        "instrucoes": "Misture tudo e sirva.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/wmkbfj1606853905.jpg"
+    },
+    {
+        "nome": "Americano",
+        "ingredientes": [
+            "30ml de Campari",
+            "30ml de vermute doce",
+            "água com gás",
+            "gelo"
+        ],
+        "instrucoes": "Misture Campari e vermute com gelo e complete com água com gás.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/trwruu1478253126.jpg"
+    },
+    {
+        "nome": "Bellini",
+        "ingredientes": [
+            "30ml de purê de pêssego",
+            "90ml de prosecco"
+        ],
+        "instrucoes": "Coloque o purê na taça e complete com prosecco.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/eaag491504367543.jpg"
+    },
+    {
+        "nome": "French 75",
+        "ingredientes": [
+            "30ml de gin",
+            "15ml de suco de limão",
+            "15ml de xarope de açúcar",
+            "champanhe"
+        ],
+        "instrucoes": "Misture gin, limão e açúcar e complete com champanhe.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/4qnyty1504368615.jpg"
+    },
+    {
+        "nome": "White Russian",
+        "ingredientes": [
+            "40ml de vodca",
+            "20ml de licor de café",
+            "creme"
+        ],
+        "instrucoes": "Misture tudo em um copo com gelo.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/vsrupw1472405732.jpg"
+    },
+    {
+        "nome": "Mint Julep",
+        "ingredientes": [
+            "50ml de bourbon",
+            "hortelã",
+            "açúcar",
+            "gelo picado"
+        ],
+        "instrucoes": "Amasse hortelã com açúcar, adicione bourbon e gelo.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/squyyq1439907312.jpg"
+    },
+    {
+        "nome": "Caipiroska",
+        "ingredientes": [
+            "50ml de vodca",
+            "1 limão",
+            "açúcar",
+            "gelo"
+        ],
+        "instrucoes": "Mesmo preparo da caipirinha, substituindo cachaça por vodca.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/ypl13s1504890158.jpg"
+    },
+    {
+        "nome": "Moscow Mule",
+        "ingredientes": [
+            "50ml de vodca",
+            "suco de limão",
+            "gengibre ou ginger beer",
+            "gelo"
+        ],
+        "instrucoes": "Misture tudo em caneca metálica.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/3pylqc1504370988.jpg"
+    },
+    {
+        "nome": "Singapore Sling",
+        "ingredientes": [
+            "30ml de gin",
+            "15ml de cherry brandy",
+            "7,5ml de Cointreau",
+            "7,5ml de Benedictine",
+            "120ml de suco de abacaxi",
+            "gelo"
+        ],
+        "instrucoes": "Misture tudo com gelo e sirva.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/qsyqqq1441553437.jpg"
+    },
+    {
+        "nome": "Paloma",
+        "ingredientes": [
+            "50ml de tequila",
+            "suco de limão",
+            "refrigerante de toranja",
+            "gelo"
+        ],
+        "instrucoes": "Misture tequila e suco de limão com gelo e complete com refrigerante de toranja.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/samm5n1513706426.jpg"
+    },
+    {
+        "nome": "Vesper Martini",
+        "ingredientes": [
+            "60ml de gin",
+            "20ml de vodca",
+            "10ml de vermute seco",
+            "gelo"
+        ],
+        "instrucoes": "Agite todos os ingredientes com gelo e sirva com uma casca de limão.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/mtdxpa1504374514.jpg"
+    },
+    {
+        "nome": "Sazerac",
+        "ingredientes": [
+            "50ml de rye whisky",
+            "1 cubo de açúcar",
+            "gotas de Peychaud's Bitters",
+            "absinto",
+            "gelo"
+        ],
+        "instrucoes": "Amasse o açúcar com os bitters, adicione whisky e gelo. Enxágue o copo com absinto e sirva.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/vvpxwy1439907208.jpg"
+    },
+    {
+        "nome": "Hurricane",
+        "ingredientes": [
+            "50ml de rum claro",
+            "50ml de rum escuro",
+            "25ml de suco de limão",
+            "25ml de suco de laranja",
+            "15ml de xarope de grenadine",
+            "gelo"
+        ],
+        "instrucoes": "Misture todos os ingredientes com gelo e sirva.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/n4o7p31504889814.jpg"
+    },
+    {
+        "nome": "Zombie",
+        "ingredientes": [
+            "30ml de rum claro",
+            "30ml de rum dourado",
+            "30ml de rum overproof",
+            "15ml de suco de limão",
+            "15ml de suco de abacaxi",
+            "15ml de suco de laranja",
+            "15ml de xarope de grenadine",
+            "gelo"
+        ],
+        "instrucoes": "Misture todos os ingredientes com gelo e sirva.",
+        "imagem": "https://www.thecocktaildb.com/images/media/drink/2en32m1509557725.jpg"
+    }
+]
