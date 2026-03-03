@@ -1,6 +1,8 @@
 [
     {
+        "id": 1,
         "nome": "Caipirinha",
+        "custo": ,
         "ingredientes": [
             "50ml de cachaça",
             "1 limão",
@@ -11,7 +13,9 @@
         "imagem": "https://www.thecocktaildb.com/images/media/drink/xyrppt1469090521.jpg"
     },
     {
+        "id": 2,
         "nome": "Mojito",
+        "custo":,
         "ingredientes": [
             "50ml de rum branco",
             "1 limão",
@@ -24,7 +28,9 @@
         "imagem": "https://www.thecocktaildb.com/images/media/drink/metwgh1606770327.jpg"
     },
     {
+        "id": 3,
         "nome": "Daiquiri",
+        "custo":,
         "ingredientes": [
             "50ml de rum branco",
             "25ml de suco de limão",
@@ -36,7 +42,9 @@
     },
 
     {
+        "id": 4,
         "nome": "Margarita",
+        "custo":,
         "ingredientes": [
             "50ml de tequila",
             "25ml de triple sec",
@@ -48,7 +56,9 @@
         "imagem": "https://www.thecocktaildb.com/images/media/drink/5noda61589575158.jpg"
     },
     {
+        "id": 5,
         "nome": "Piña Colada",
+        "custo":,
         "ingredientes": [
             "50ml de rum",
             "100ml de suco de abacaxi",
@@ -59,7 +69,9 @@
         "imagem": "https://www.thecocktaildb.com/images/media/drink/cpf4j51504371346.jpg"
     },
     {
+        "id": 6,
         "nome": "Bloody Mary",
+        "custo":,
         "ingredientes": [
             "50ml de vodca",
             "100ml de suco de tomate",
@@ -74,7 +86,9 @@
         "imagem": "https://www.thecocktaildb.com/images/media/drink/t6caa21582485702.jpg"
     },
     {
+        "id": 7,
         "nome": "Manhattan",
+        "custo":,
         "ingredientes": [
             "50ml de whisky",
             "20ml de vermute doce",
@@ -85,7 +99,9 @@
         "imagem": "https://www.thecocktaildb.com/images/media/drink/ec2jtz1504373761.jpg"
     },
     {
+        "id": 8,
         "nome": "Old Fashioned",
+        "custo":,
         "ingredientes": [
             "50ml de bourbon",
             "1 cubo de açúcar",
@@ -97,7 +113,9 @@
         "imagem": "https://www.thecocktaildb.com/images/media/drink/vrwquq1478252802.jpg"
     },
     {
+        "id": 9,
         "nome": "Cosmopolitan",
+        "custo":,
         "ingredientes": [
             "40ml de vodca",
             "20ml de triple sec",
@@ -109,7 +127,9 @@
         "imagem": "https://www.thecocktaildb.com/images/media/drink/kpsajh1504368362.jpg"
     },
     {
+        "id": 10,
         "nome": "Negroni",
+        "custo":,
         "ingredientes": [
             "30ml de gin",
             "30ml de vermute rosso",
@@ -120,7 +140,9 @@
         "imagem": "https://www.thecocktaildb.com/images/media/drink/qgdu971561574065.jpg"
     },
     {
+        "id": 11,
         "nome": "Aperol Spritz",
+        "custo":,
         "ingredientes": [
             "60ml de Aperol",
             "90ml de prosecco",
@@ -131,7 +153,9 @@
         "imagem": "https://www.thecocktaildb.com/images/media/drink/iloasq1587661955.jpg"
     },
     {
+        "id": 12,
         "nome": "Whisky Sour",
+        "custo":,
         "ingredientes": [
             "50ml de whisky",
             "25ml de suco de limão",
@@ -142,7 +166,9 @@
         "imagem": "https://www.thecocktaildb.com/images/media/drink/hbkfsh1589574990.jpg"
     },
     {
+        "id": 13,
         "nome": "Mai Tai",
+        "custo":,
         "ingredientes": [
             "40ml de rum branco",
             "20ml de rum escuro",
@@ -155,7 +181,9 @@
         "imagem": "https://www.thecocktaildb.com/images/media/drink/twyrrp1439907470.jpg"
     },
     {
+        "id": 14,
         "nome": "Gin Tônica",
+        "custo":,
         "ingredientes": [
             "50ml de gin",
             "água tônica",
@@ -167,6 +195,7 @@
     },
     {
         "nome": "Martini",
+        "custo":,
         "ingredientes": [
             "60ml de gin",
             "10ml de vermute seco",
@@ -177,6 +206,7 @@
     },
     {
         "nome": "Espresso Martini",
+        "custo":,
         "ingredientes": [
             "40ml de vodca",
             "20ml de licor de café",
@@ -188,6 +218,7 @@
     },
     {
         "nome": "Tom Collins",
+        "custo":,
         "ingredientes": [
             "50ml de gin",
             "25ml de suco de limão",
@@ -200,6 +231,7 @@
     },
     {
         "nome": "Sidecar",
+        "custo":,
         "ingredientes": [
             "50ml de conhaque",
             "20ml de triple sec",
@@ -211,6 +243,7 @@
     },
     {
         "nome": "Irish Coffee",
+        "custo":,
         "ingredientes": [
             "40ml de whiskey irlandês",
             "1 xícara de café quente",
@@ -222,6 +255,7 @@
     },
     {
         "nome": "Sex on the Beach",
+        "custo":,
         "ingredientes": [
             "40ml de vodca",
             "40ml de suco de laranja",
@@ -234,6 +268,7 @@
     },
     {
         "nome": "Tequila Sunrise",
+        "custo":,
         "ingredientes": [
             "50ml de tequila",
             "100ml de suco de laranja",
@@ -245,6 +280,7 @@
     },
     {
         "nome": "Cuba Libre",
+        "custo":,
         "ingredientes": [
             "50ml de rum",
             "Coca-Cola",
@@ -256,6 +292,7 @@
     },
     {
         "nome": "Americano",
+        "custo":,
         "ingredientes": [
             "30ml de Campari",
             "30ml de vermute doce",
@@ -267,6 +304,7 @@
     },
     {
         "nome": "Bellini",
+        "custo":,
         "ingredientes": [
             "30ml de purê de pêssego",
             "90ml de prosecco"
@@ -276,6 +314,7 @@
     },
     {
         "nome": "French 75",
+        "custo":,
         "ingredientes": [
             "30ml de gin",
             "15ml de suco de limão",
@@ -287,6 +326,7 @@
     },
     {
         "nome": "White Russian",
+        "custo":,
         "ingredientes": [
             "40ml de vodca",
             "20ml de licor de café",
@@ -297,6 +337,7 @@
     },
     {
         "nome": "Mint Julep",
+        "custo":,
         "ingredientes": [
             "50ml de bourbon",
             "hortelã",
@@ -308,6 +349,7 @@
     },
     {
         "nome": "Caipiroska",
+        "custo":,
         "ingredientes": [
             "50ml de vodca",
             "1 limão",
@@ -319,6 +361,7 @@
     },
     {
         "nome": "Moscow Mule",
+        "custo":,
         "ingredientes": [
             "50ml de vodca",
             "suco de limão",
@@ -330,6 +373,7 @@
     },
     {
         "nome": "Singapore Sling",
+        "custo":,
         "ingredientes": [
             "30ml de gin",
             "15ml de cherry brandy",
@@ -343,6 +387,7 @@
     },
     {
         "nome": "Paloma",
+        "custo":,
         "ingredientes": [
             "50ml de tequila",
             "suco de limão",
@@ -354,6 +399,7 @@
     },
     {
         "nome": "Vesper Martini",
+        "custo":,
         "ingredientes": [
             "60ml de gin",
             "20ml de vodca",
@@ -365,6 +411,7 @@
     },
     {
         "nome": "Sazerac",
+        "custo":,
         "ingredientes": [
             "50ml de rye whisky",
             "1 cubo de açúcar",
@@ -377,6 +424,7 @@
     },
     {
         "nome": "Hurricane",
+        "custo":,
         "ingredientes": [
             "50ml de rum claro",
             "50ml de rum escuro",
@@ -390,6 +438,7 @@
     },
     {
         "nome": "Zombie",
+        "custo":,
         "ingredientes": [
             "30ml de rum claro",
             "30ml de rum dourado",
@@ -404,3 +453,18 @@
         "imagem": "https://www.thecocktaildb.com/images/media/drink/2en32m1509557725.jpg"
     }
 ]
+
+/* -- Modelo de cocktail para referência
+
+{
+    "id": 0,
+    "nome": "",
+    "custo": 0.00,
+    "ingredientes": [
+        "",
+        "",
+        ""
+    ],
+    "instrucoes": "",
+    "imagem": ""
+}*/
